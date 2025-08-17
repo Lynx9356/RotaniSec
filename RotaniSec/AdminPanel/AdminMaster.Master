@@ -1,0 +1,77 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="AdminMaster.master.cs" Inherits="RotaniSec.AdminPanel.AdminMaster" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <link href="Assets/AdminPanel.css" rel="stylesheet" />
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div>
+            <div class="header">
+                <a href="Default.aspx">
+                    <img src="/Foto/WhatsApp Görsel 2025-06-29 saat 16.42.40_65ae1db3.jpg" width="150"></a>
+                <h1 class="sayfaAdi">Rotanı Seç</h1>
+                <div class="kullaniciAdi">
+                    <asp:Label ID="lbl_kullaniciadi" class="kullaniciAdi" runat="server"></asp:Label>
+                    <asp:LinkButton ID="lbtn_cikis" runat="server" OnClick="lbtn_cikis_Click">Çıkış Yap</asp:LinkButton>
+                </div>
+            </div>
+            <div class="container">
+                <div class="sidebar">
+                    <a href="Default.aspx">
+                        <div class="menuItem">Anasayfa</div>
+                    </a>
+                    <br />
+                    <label>Kategori İşlemleri</label>
+                    <a href="KategoriListele.aspx">
+                        <div class="menuItem">Kategori Listele</div>
+                    </a>
+                    <a href="KategoriEkle.aspx">
+                        <div class="menuItem">Kategori Ekle</div>
+                    </a>
+                    <br />
+                    <label>İl İşlemleri</label>
+                    <a href="İlListele.aspx">
+                        <div class="menuItem">İl Listele</div>
+                    </a>
+                    <a href="İlEkle.aspx">
+                        <div class="menuItem">İl Ekle</div>
+                    </a>
+                    <br />
+                    <asp:Panel ID="pnl_adminicin" runat="server" Visible="false">
+                        <label>Kullanıcı İşlemleri</label>
+                        <a href="KullaniciListele.aspx">
+                            <div class="menuItem">Kullanıcı Listele</div>
+                        </a>
+                        <a href="KullaniciEkle.aspx">
+                            <div class="menuItem">Kullanıcı Ekle</div>
+                        </a>
+                    </asp:Panel>
+                    <br />
+                    <label>Yer İşlemleri</label>
+                    <a href="YerleriListele.aspx">
+                        <div class="menuItem">Yerleri Listele</div>
+                    </a>
+                    <a href="YerEkle.aspx">
+                        <div class="menuItem">Yer Ekle</div>
+                    </a>
+                    <br />
+                    <label>Yer İşlemleri</label>
+                    <a href="YorumListele.aspx">
+                        <div class="menuItem">Yorumları Listele</div>
+                    </a>
+                </div>
+                <div class="content">
+                    <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                    </asp:ContentPlaceHolder>
+                </div>
+            </div>
+        </div>
+    </form>
+</body>
+</html>

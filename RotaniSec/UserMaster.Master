@@ -1,0 +1,55 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="UserMaster.master.cs" Inherits="RotaniSec.UserMaster" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <link href="Assets/CSS/UserCss.css" rel="stylesheet" />
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div>
+            <div class="header">
+                <a href="Default.aspx">
+                    <img src="/Foto/WhatsApp Görsel 2025-06-29 saat 16.42.40_65ae1db3.jpg" width="150"></a>
+                <h1 class="sayfaAdi">Rotanı Seç</h1>
+                <div class="kullaniciAdi">
+                    <asp:Panel ID="pnl_girisVar" runat="server" Visible="false">
+                        <asp:Label ID="lbl_kullaniciadi" class="kullaniciAdi" runat="server"></asp:Label>
+                        <asp:LinkButton ID="lbtn_cikis" runat="server" OnClick="lbtn_cikis_Click">Çıkış Yap</asp:LinkButton>
+                    </asp:Panel>
+                    <asp:Panel ID="pnl_girisYok" runat="server" Visible="true">
+                        <a href="UserLogin.aspx">Giriş Yap</a>
+                        <a href="KayitOl.aspx">Kayıt Ol</a>
+                    </asp:Panel>
+                </div>
+            </div>
+            <div class="container">
+                <div class="sidebar">
+                    <div class="butonlar">
+                        <asp:LinkButton ID="lbtn_sehir" runat="server" OnClick="lbtn_sehir_Click">Şehre Göre</asp:LinkButton>
+                        <asp:LinkButton ID="lbtn_kategori" runat="server" OnClick="lbtn_kategori_Click">Kategoriye Göre</asp:LinkButton>
+                    </div>
+                    <div class="mastermenu">
+                        <asp:Repeater ID="rp_menu" runat="server">
+                            <ItemTemplate>
+                                <a href="GoreListele.aspx?id=<%# Eval("ID")%>">
+                                    <img src="../Foto/<%# Eval("Foto")%>" alt="Alternate Text" width="50" />
+                                    <%#Eval("Isim") %>
+                                </a>
+                            </ItemTemplate>
+                        </asp:Repeater>
+                    </div>
+                </div>
+                <div class="content">
+                    <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                    </asp:ContentPlaceHolder>
+                </div>
+            </div>
+        </div>
+    </form>
+</body>
+</html>

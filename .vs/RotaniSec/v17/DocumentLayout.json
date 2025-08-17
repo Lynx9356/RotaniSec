@@ -1,0 +1,63 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\celil\\source\\repos\\RotaniSec\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{41AF7A6A-0273-4952-8A49-42D3DBE96271}|RotaniSec\\RotaniSec.csproj|c:\\users\\celil\\source\\repos\\rotanisec\\rotanisec\\usermaster.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{41AF7A6A-0273-4952-8A49-42D3DBE96271}|RotaniSec\\RotaniSec.csproj|solutionrelative:rotanisec\\usermaster.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B691571A-491A-493C-A79C-5656910F04BA}|DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\celil\\source\\repos\\rotanisec\\dataaccesslayer\\datamodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B691571A-491A-493C-A79C-5656910F04BA}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\datamodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DataModel.cs",
+              "DocumentMoniker": "C:\\Users\\celil\\source\\repos\\RotaniSec\\DataAccessLayer\\DataModel.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\DataModel.cs",
+              "ToolTip": "C:\\Users\\celil\\source\\repos\\RotaniSec\\DataAccessLayer\\DataModel.cs",
+              "RelativeToolTip": "DataAccessLayer\\DataModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOgDAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T11:36:07.818Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserMaster.Master",
+              "DocumentMoniker": "C:\\Users\\celil\\source\\repos\\RotaniSec\\RotaniSec\\UserMaster.Master",
+              "RelativeDocumentMoniker": "RotaniSec\\UserMaster.Master",
+              "ToolTip": "C:\\Users\\celil\\source\\repos\\RotaniSec\\RotaniSec\\UserMaster.Master",
+              "RelativeToolTip": "RotaniSec\\UserMaster.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-16T11:51:03.686Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
